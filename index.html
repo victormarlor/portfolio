@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Victor Martin Lorenzo | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Portfolio of Victor Martin Lorenzo, Full-Stack Developer & Software Engineer based in Madrid, Spain."
+  />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <div class="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+      <!-- Top bar -->
+      <header class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-10">
+        <div>
+          <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">
+            Victor Martin Lorenzo
+          </h1>
+          <p class="text-sm sm:text-base text-slate-400 mt-1">
+            Full-Stack Developer & Software Engineer · Madrid, Spain
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-sm">
+          <a
+            href="mailto:victormarlor@yahoo.es"
+            class="px-3 py-1 rounded-full border border-slate-700 hover:border-slate-400 hover:text-slate-50 transition"
+          >
+            ✉️ Email
+          </a>
+          <a
+            href="https://github.com/victormarlor"
+            target="_blank"
+            class="px-3 py-1 rounded-full border border-slate-700 hover:border-slate-400 hover:text-slate-50 transition"
+          >
+            💻 GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/tu-linkedin-aqui"
+            target="_blank"
+            class="px-3 py-1 rounded-full border border-slate-700 hover:border-slate-400 hover:text-slate-50 transition"
+          >
+            🔗 LinkedIn
+          </a>
+        </div>
+      </header>
+
+      <!-- Badge + intro -->
+      <section class="mb-12">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-300 text-xs sm:text-sm mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Open to MLH Fellowship & hackathons
+        </div>
+        <div class="grid gap-8 md:grid-cols-[3fr,2fr] items-start">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-semibold mb-3">
+              I like building things that actually run.
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              I’m a dedicated full-stack developer focused on building real-world applications with
+              <span class="font-medium text-sky-300">Django</span> and
+              <span class="font-medium text-sky-300">React</span>.  
+              I enjoy working on projects where software meets hardware — robotics, automation, and systems that solve
+              concrete problems for real users.
+            </p>
+            <p class="text-slate-400 text-sm sm:text-base mt-3">
+              I learn fast, I don’t give up easily, and I work best in teams where people are curious, honest, and
+              obsessed with shipping.
+            </p>
+          </div>
+
+          <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-lg shadow-slate-950/60">
+            <h3 class="text-sm font-semibold text-slate-200 mb-3">
+              Snapshot
+            </h3>
+            <dl class="space-y-2 text-xs sm:text-sm">
+              <div class="flex justify-between gap-4">
+                <dt class="text-slate-400">Main stack</dt>
+                <dd class="text-slate-100">Python, Django, React, JavaScript</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-slate-400">Focus</dt>
+                <dd class="text-slate-100">Full-stack web · Robotics</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-slate-400">Languages</dt>
+                <dd class="text-slate-100">Spanish (native), English (C1 approx.)</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-slate-400">Currently</dt>
+                <dd class="text-slate-100">Preparing for MLH, building projects</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="mb-14">
+        <div class="flex items-baseline justify-between gap-4 mb-5">
+          <h2 class="text-xl sm:text-2xl font-semibold">Selected Projects</h2>
+          <span class="text-xs sm:text-sm text-slate-500">
+            Real, not tutorial projects
+          </span>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <!-- WallDrink -->
+          <article class="group bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 hover:border-sky-500/60 hover:-translate-y-1 transition-all duration-200 shadow-lg shadow-slate-950/60">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="text-lg font-semibold text-slate-50">
+                WallDrink
+              </h3>
+              <span class="text-[10px] uppercase tracking-wide text-emerald-300 bg-emerald-500/10 border border-emerald-500/40 rounded-full px-2 py-0.5">
+                Full-Stack
+              </span>
+            </div>
+            <p class="text-sm text-slate-300 mb-3">
+              Dynamic pricing platform for bars and restaurants.  
+              Built with Django REST Framework and React to update product prices in real time based on demand.
+            </p>
+            <ul class="text-xs text-slate-400 space-y-1 mb-4">
+              <li>• Django REST API + React SPA</li>
+              <li>• Authentication, admin dashboard, real-time updates</li>
+              <li>• Focused on clean architecture and scalability</li>
+            </ul>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap gap-2 text-[11px]">
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">Django</span>
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">React</span>
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">REST API</span>
+              </div>
+              <a
+                href="https://github.com/victormarlor/WallDrink"
+                target="_blank"
+                class="text-xs text-sky-300 hover:text-sky-200 underline underline-offset-2"
+              >
+                View on GitHub →
+              </a>
+            </div>
+          </article>
+
+          <!-- Jammer -->
+          <article class="group bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 hover:border-sky-500/60 hover:-translate-y-1 transition-all duration-200 shadow-lg shadow-slate-950/60">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="text-lg font-semibold text-slate-50">
+                Jammer
+              </h3>
+              <span class="text-[10px] uppercase tracking-wide text-amber-300 bg-amber-500/10 border border-amber-500/40 rounded-full px-2 py-0.5">
+                Robotics
+              </span>
+            </div>
+            <p class="text-sm text-slate-300 mb-3">
+              Robot controlled via Raspberry Pi with two modes: remote control and autonomous driving.
+              Built to explore low-level control, networking, and real-time decision making.
+            </p>
+            <ul class="text-xs text-slate-400 space-y-1 mb-4">
+              <li>• Raspberry Pi based control</li>
+              <li>• Remote and autonomous navigation modes</li>
+              <li>• Focus on robustness and experimentation</li>
+            </ul>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap gap-2 text-[11px]">
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">Raspberry Pi</span>
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">Python</span>
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">Robotics</span>
+              </div>
+              <span class="text-xs text-slate-500 italic">
+                Private / under construction
+              </span>
+            </div>
+          </article>
+
+          <!-- MarIA -->
+          <article class="group bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 hover:border-sky-500/60 hover:-translate-y-1 transition-all duration-200 shadow-lg shadow-slate-950/60">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="text-lg font-semibold text-slate-50">
+                MarIA
+              </h3>
+              <span class="text-[10px] uppercase tracking-wide text-fuchsia-300 bg-fuchsia-500/10 border border-fuchsia-500/40 rounded-full px-2 py-0.5">
+                In Progress
+              </span>
+            </div>
+            <p class="text-sm text-slate-300 mb-3">
+              Home monitoring robot that combines SLAM and computer vision (YOLO-based) to track and monitor people
+              safely in indoor environments.
+            </p>
+            <ul class="text-xs text-slate-400 space-y-1 mb-4">
+              <li>• SLAM for indoor navigation</li>
+              <li>• Human detection and tracking</li>
+              <li>• Focused on safety and assistance scenarios</li>
+            </ul>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap gap-2 text-[11px]">
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">SLAM</span>
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">YOLO (planned)</span>
+                <span class="px-2 py-1 rounded-full bg-slate-800 text-sky-200">Robotics</span>
+              </div>
+              <span class="text-xs text-slate-500 italic">
+                WIP · Final degree project
+              </span>
+            </div>
+          </article>
+
+          <!-- Slot for future / MLH projects -->
+          <article class="bg-slate-900/30 border border-dashed border-slate-700 rounded-2xl p-5 sm:p-6">
+            <h3 class="text-lg font-semibold text-slate-200 mb-2">
+              Next Projects
+            </h3>
+            <p class="text-sm text-slate-400 mb-3">
+              I keep shipping new things: hackathon projects, experiments with AI, and tools that solve small but real
+              problems.  
+              If we work together, I’d love to build something meaningful with your team.
+            </p>
+            <p class="text-xs text-slate-500">
+              (This slot is intentionally left for upcoming MLH / hackathon projects.)
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education & Achievements -->
+      <section class="mb-14 grid gap-8 md:grid-cols-2">
+        <!-- Education -->
+        <div>
+          <h2 class="text-xl sm:text-2xl font-semibold mb-4">Education</h2>
+          <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-lg shadow-slate-950/60">
+            <h3 class="text-sm font-semibold text-slate-100">
+              Bachelor’s Degree in Computer Engineering
+            </h3>
+            <p class="text-xs text-slate-400 mt-1">
+              Universidad Europea de Madrid
+            </p>
+            <p class="text-xs text-slate-400">
+              Exchange semester at University of California, Santa Barbara (UCSB)
+            </p>
+            <p class="text-xs text-slate-400 mt-3">
+              Built projects combining software, robotics, and networking.  
+              Exposure to international environments and diverse engineering teams.
+            </p>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div>
+          <h2 class="text-xl sm:text-2xl font-semibold mb-4">Highlights</h2>
+          <div class="space-y-4">
+            <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-4 sm:p-5">
+              <h3 class="text-sm font-semibold text-slate-100">
+                3rd Place · Hackrocks CTF
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">
+                Security-focused competition solving real-world inspired challenges under time pressure.
+              </p>
+            </div>
+            <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-4 sm:p-5">
+              <h3 class="text-sm font-semibold text-slate-100">
+                Hackathons & MLH
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">
+                Actively preparing to participate in MLH hackathons and fellowship programs, with a focus on building
+                full-stack projects and experimenting with robotics / automation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="mb-14">
+        <h2 class="text-xl sm:text-2xl font-semibold mb-4">Skills</h2>
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 shadow-lg shadow-slate-950/60">
+          <dl class="grid gap-4 sm:grid-cols-3 text-xs sm:text-sm">
+            <div>
+              <dt class="font-semibold text-slate-200 mb-1">Languages</dt>
+              <dd class="text-slate-400">
+                Python, JavaScript
+              </dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-slate-200 mb-1">Frameworks</dt>
+              <dd class="text-slate-400">
+                Django, React
+              </dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-slate-200 mb-1">Tools</dt>
+              <dd class="text-slate-400">
+                Git, Linux, Raspberry Pi, REST APIs
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="mb-6">
+        <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 sm:p-6 text-center">
+          <h2 class="text-lg sm:text-xl font-semibold mb-2">
+            Let’s build something together.
+          </h2>
+          <p class="text-sm text-slate-300 mb-4 max-w-xl mx-auto">
+            If you’re looking for someone who learns fast, doesn’t mind getting his hands dirty,
+            and actually ships, I’d be happy to talk.
+          </p>
+          <div class="flex flex-wrap justify-center gap-3 text-sm">
+            <a
+              href="mailto:victormarlor@yahoo.es"
+              class="px-4 py-2 rounded-full bg-sky-600 hover:bg-sky-500 text-slate-50 font-medium transition"
+            >
+              Contact me
+            </a>
+            <a
+              href="https://github.com/victormarlor"
+              target="_blank"
+              class="px-4 py-2 rounded-full border border-slate-700 hover:border-slate-400 text-slate-200 transition"
+            >
+              View my GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="mt-6 text-center text-[11px] text-slate-600">
+        Built with ❤️, Tailwind CSS, and too many coffee breaks.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
